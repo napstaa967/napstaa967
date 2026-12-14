@@ -1,8 +1,9 @@
 ### Stuff
 
-Hey, im ren
+Hey, im audrey
 
-dunno how i learnt to code
-bi nonbinary
+I suck at programming
+I port mods sometimes
+bi transfem
 
 the code files are for the pride flag effect on embeds
